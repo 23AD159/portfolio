@@ -1,217 +1,256 @@
 <!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <meta charset = "UTF-8">
-        <meta http-equiv = "X-UA-Compatible" content ="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Portfolio</title>
-        <link rel="stylesheet" href="styles.css">
-        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-        <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
-    </head>
-    <body>
-        <header class = "header">
-            <a href = "a" class ="logo" >Portfolio</a>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yamuna Shri | AI & Data Science Portfolio</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Portfolio of Yamuna Shri, a B.Tech student in Artificial Intelligence and Data Science at Sri Eshwar College of Engineering, passionate about AI, Machine Learning, and Full-Stack Development.">
+    <meta name="keywords" content="Yamuna Shri, Portfolio, AI, Data Science, Machine Learning, Web Developer, Full-Stack Developer">
+    
+    <!-- CSS and CDNs -->
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Typed.js for typewriter effect -->
+    <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
+</head>
 
-            <nav class="navbar">
-                <a href="#home" style="--i:1" class="active">Home</a>
-                <a href="#about" style="--i:2">About</a>
-                <a href="#skills" style="--i:3">Skills</a>
-                <a href="#projects" style="--i:4">Projects</a>
-                <a href="#contact" style="--i:5">Contact</a>
-            </nav>
-        </header>
-        <section class="home" id="home">
-            <div class="home-content">
-                <h3>Hello and Welcome!</h3><br>
-                <h3>I'm Yamuna Shri</h3><br><br>
-                <h3>And I'm <span class="text"></span></h3>
-                <p>An enthusiastic learner in the field of technology, currently pursuing my B.Tech in Artificial Intelligence and Data Science at Sri Eshwar College of Engineering,
-                    <br> with a passion for technology and a drive to grow into a skilled and impactful professional.</p>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <a href="#home" class="logo">Yamuna Shri</a>
+
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home" style="--i:1" class="active">Home</a>
+            <a href="#about" style="--i:2">About</a>
+            <a href="#skills" style="--i:3">Skills</a>
+            <a href="#projects" style="--i:4">Projects</a>
+            <a href="#highlights" style="--i:5">Highlights</a>
+            <a href="#contact" style="--i:6">Contact</a>
+            <a href="assets/resume.pdf" download class="resume-btn" style="--i:7">Resume</a>
+        </nav>
+    </header>
+
+    <!-- Home/Hero Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello and Welcome!</h3>
+            <h1>I'm Yamuna Shri</h1>
+            <h3>And I'm a <span class="text"></span></h3>
+            <p>An enthusiastic learner in technology, pursuing a B.Tech in <b>Artificial Intelligence and Data Science</b> at Sri Eshwar College of Engineering. I love building smart, useful software and growing into an impactful technologist.</p>
+            
             <div class="home-sci">
-                <a href="#" style="--i:7"><i class="bx bxl-facebook"></i></a>
-                <a href="#" style="--i:8"><i class='bx bxl-instagram' ></i></a>
-                <a href="#" style="--i:9"><i class='bx bxl-whatsapp' ></i></a>
-                <a href="#" style="--i:10"><i class='bx bxl-github'></i></a>
-
+                <a href="https://www.linkedin.com/in/yamuna-shri-536533291/" target="_blank" style="--i:7" title="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://github.com/23AD159" target="_blank" style="--i:8" title="GitHub"><i class="bx bxl-github"></i></a>
+                <a href="https://wa.me/916369705152" target="_blank" style="--i:9" title="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+                <a href="https://www.instagram.com/_.yamuna_.05?igsh=a3hlZHQwYTZsY2c2&utm_source=ig_contact_invite" target="_blank" style="--i:10" title="Instagram"><i class="bx bxl-instagram"></i></a>
             </div>
-            <a href ="#" class="btn-box">More About Me</a>
+            <a href="#about" class="btn-primary">More About Me</a>
+        </div>
+        <div class="home-img">
+            <img src="assets/profile.jpg" alt="Yamuna Shri Profile" class="profile-image">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about reveal" id="about">
+        <div class="about-text">
+            <h2>About <span>Me</span></h2>
+            <p>I’m Yamuna Shri, currently pursuing my B.Tech in Artificial Intelligence and Data Science at Sri Eshwar College of Engineering. I am passionate about technology and driven by a constant curiosity to explore innovative solutions that make a real-world impact.</p>
+            <p>With a tenacious mindset, strong problem-solving skills, and a commitment to delivering high-quality outcomes, I approach every project as an opportunity to learn and grow. I believe in combining creativity with technical expertise to craft solutions that are both effective and meaningful.</p>
+            <a href="#projects" class="btn-outline">See Projects</a>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section reveal">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <div class="skill-groups">
+            <div class="skill-card">
+                <h3>Web Technologies</h3>
+                <div class="skill-badges">
+                    <span class="badge badge-green">HTML</span>
+                    <span class="badge badge-green">CSS</span>
+                    <span class="badge badge-green">JavaScript</span>
+                    <span class="badge badge-green">React</span>
+                    <span class="badge badge-green">Express.js</span>
+                    <span class="badge badge-green">RESTful APIs</span>
+                </div>
             </div>
-            <div class="home-img">
-                <img src="assets/profile.jpg" alt="Profile" class="profile-image">
+
+            <div class="skill-card">
+                <h3>Programming Languages</h3>
+                <div class="skill-badges">
+                    <span class="badge badge-green">Python</span>
+                    <span class="badge badge-green">Java</span>
+                    <span class="badge badge-green">C</span>
+                    <span class="badge badge-green">C++</span>
+                </div>
             </div>
-        </section>
 
-        <section class ="about" id="about">
-            <div class="about-img">
-                <img src="assets/image-canva(1).jpg" alt="About Me  ">
+            <div class="skill-card">
+                <h3>Data Analytics & Databases</h3>
+                <div class="skill-badges">
+                    <span class="badge badge-green">SQL</span>
+                    <span class="badge badge-green">MongoDB</span>
+                    <span class="badge badge-green">Power BI</span>
+                    <span class="badge badge-green">Tableau</span>
+                    <span class="badge badge-green">Excel</span>
+                    <span class="badge badge-green">Pandas</span>
+                    <span class="badge badge-green">NumPy</span>
+                    <span class="badge badge-green">Matplotlib</span>
                 </div>
-                <div class="about-text">
-                    <h2>About <span>Me</span></h2>
-                    <p>I’m Yamuna Shri, currently pursuing my B.Tech in Artificial Intelligence and Data Science at Sri Eshwar College of Engineering. I am passionate about technology and driven by a constant curiosity to explore innovative solutions that make a real-world impact.
-
-                        With a tenacious mindset, strong problem-solving skills, and a commitment to delivering high-quality outcomes, I approach every project as an opportunity to learn and grow. I believe in combining creativity with technical expertise to craft solutions that are both effective and meaningful, and I strive to contribute positively to forward-thinking and impactful initiatives.</p>
-
-                    <a href="#" class="btn-box">More About Me</a>
-                </div>
-        </section>
-
-        <section id="skills" class="section">
-            <h1 class="section-title">My <span>Skills</span></h1>
-            <div class="skill-groups">
-                
-                <div class="skill-card">
-                    <h3>Web Technologies</h3>
-                    <div class="skill-badges">
-                        <span class="badge badge-green">HTML</span>
-                        <span class="badge badge-green">CSS</span>
-                        <span class="badge badge-green">JavaScript</span>
-                        <span class="badge badge-green">React</span>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Programming</h3>
-                    <div class="skill-badges">
-                        <span class="badge badge-green">C</span>
-                        <span class="badge badge-green">C++</span>
-                        <span class="badge badge-green">Java</span>
-                        <span class="badge badge-green">Python</span>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Data Analytics & Databases</h3>
-                    <div class="skill-badges">
-                        <span class="badge badge-green">SQL</span>
-                        <span class="badge badge-green">MongoDB</span>
-                        <span class="badge badge-green">Power BI</span>
-                        <span class="badge badge-green">Tableau</span>
-                        <span class="badge badge-green">Excel</span>
-                        <span class="badge badge-green">Pandas</span>
-                        <span class="badge badge-green">NumPy</span>
-                        <span class="badge badge-green">Matplotlib</span>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Tools & Core Concepts</h3>
-                    <div class="skill-badges">
-                        <span class="badge badge-green">VS Code</span>
-                        <span class="badge badge-green">GitHub</span>
-                        <span class="badge badge-green">Jupyter</span>
-                        <span class="badge badge-green">Canva</span>
-                        <span class="badge badge-green">DBMS</span>
-                        <span class="badge badge-green">OOP</span>
-                    </div>
-                </div>
-
             </div>
-        </section>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-<section id="projects" class="section">
-    <h1 class="section-title">My <span>Projects</span></h1>
-    <div class="projects-grid">
-        
-        <div class="project-card">
-            <div class="project-header">
-                <h3>DeafAlert – Sound Event Detection</h3>
-                <a href="https://github.com/Yamuna-Shri" target="_blank" title="GitHub Repository"><i class='bx bxl-github' style="font-size: 28px; color: var(--navy);"></i></a>
+            <div class="skill-card">
+                <h3>Tools & Concepts</h3>
+                <div class="skill-badges">
+                    <span class="badge badge-green">VS Code</span>
+                    <span class="badge badge-green">GitHub</span>
+                    <span class="badge badge-green">Jupyter Notebook</span>
+                    <span class="badge badge-green">DBMS</span>
+                    <span class="badge badge-green">OOP</span>
+                    <span class="badge badge-green">Docker</span>
+                </div>
             </div>
-            <p>Designed a real-time AI system to detect and classify 20+ household sounds with localization and emergency prioritization. Optimized for low-latency offline inference on mobile devices.</p>
-            <div class="tool-badges">
-                <span class="badge badge-green">Python</span>
-                <span class="badge badge-green">TensorFlow</span>
-                <span class="badge badge-green">CNN-LSTM</span>
-                <span class="badge badge-green">Few-Shot Learning</span>
-                <span class="badge badge-green">TF Lite</span>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section reveal">
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>DeafAlert – Sound Event Detection</h3>
+                    <a href="https://github.com/23AD159/soundsense" target="_blank" title="GitHub Repository"><i class="bx bxl-github" style="font-size: 28px;"></i></a>
+                </div>
+                <p>Designed a real-time AI system to detect and classify 20+ household sounds with localization and emergency prioritization. Optimized for low-latency offline inference on mobile devices.</p>
+                <div class="tool-badges">
+                    <span class="badge">Python</span>
+                    <span class="badge">TensorFlow</span>
+                    <span class="badge">CNN-LSTM</span>
+                    <span class="badge">TF Lite</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>DocuMind – Document Intelligence</h3>
+                    <a href="https://github.com/23AD159/Documind" target="_blank" title="GitHub Repository"><i class="bx bxl-github" style="font-size: 28px;"></i></a>
+                </div>
+                <p>Developed a scalable RAG-based platform for semantic search, multi-document Q&A, and insights from unstructured data using hybrid retrieval and knowledge graphs.</p>
+                <div class="tool-badges">
+                    <span class="badge">Python</span>
+                    <span class="badge">Streamlit</span>
+                    <span class="badge">FAISS</span>
+                    <span class="badge">BM25</span>
+                    <span class="badge">Groq API</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>Workforce Readiness & Digital Inclusion</h3>
+                    <a href="https://github.com/23AD159/digital_Inclusion_System" target="_blank" title="GitHub Repository"><i class="bx bxl-github" style="font-size: 28px;"></i></a>
+                </div>
+                <p>Architected a modular web app to assess student readiness using ML-based classification, resume parsing, and profile verification with trust scoring and roadmaps.</p>
+                <div class="tool-badges">
+                    <span class="badge">Python</span>
+                    <span class="badge">Flask</span>
+                    <span class="badge">Scikit-learn</span>
+                    <span class="badge">SQLAlchemy</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>AI Manipulation Detection</h3>
+                    <a href="https://github.com/23AD159/AI-Manipulation-and-Persuasion-Detection" target="_blank" title="GitHub Repository"><i class="bx bxl-github" style="font-size: 28px;"></i></a>
+                </div>
+                <p>Engineered an AI system to detect psychological manipulation in text using NLP, ML, and Transformer models, with explainable insights and counter-persuasion strategies.</p>
+                <div class="tool-badges">
+                    <span class="badge">Python</span>
+                    <span class="badge">NLP</span>
+                    <span class="badge">BERT</span>
+                    <span class="badge">Streamlit</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Grid Section -->
+    <section id="highlights" class="section reveal">
+        <h2 class="section-title">Quick <span>Highlights</span></h2>
+        <div class="grid-2x2">
+            <a href="certifications.html" class="grid-item">
+                <h3>Certifications</h3>
+                <p style="color: var(--muted); margin-top: 10px; font-size: 14px;">View my professional certifications and bootcamps</p>
+            </a>
+            <a href="projects-highlight.html" class="grid-item">
+                <h3>Full-Stack Projects</h3>
+                <p style="color: var(--muted); margin-top: 10px; font-size: 14px;">Explore my React, Spring Boot, and Node.js applications</p>
+            </a>
+            <a href="achievements.html" class="grid-item">
+                <h3>Achievements</h3>
+                <p style="color: var(--muted); margin-top: 10px; font-size: 14px;">LeetCode, CodeChef, and HackerRank stats and ratings</p>
+            </a>
+            <a href="#contact" class="grid-item">
+                <h3>Let's Connect</h3>
+                <p style="color: var(--muted); margin-top: 10px; font-size: 14px;">Get in touch for opportunities and collaborations</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact reveal" id="contact">
+        <div class="contact-text">
+            <h2>Contact <span>Me</span></h2>
+            <h4>Let's Work Together</h4>
+            <p>Have an exciting opportunity, project idea, or just want to connect? Send me a message, and I'll get back to you as soon as possible.</p>
+            <ul class="contact-list">
+                <li><i class="bx bxs-send"></i> yamunathangavel2005@gmail.com</li>
+                <li><i class="bx bxs-phone"></i> 6369705152</li>
+            </ul>
+            <div class="contact-icons">
+                <a href="https://www.linkedin.com/in/yamuna-shri-536533291/" target="_blank" title="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://github.com/23AD159" target="_blank" title="GitHub"><i class="bx bxl-github"></i></a>
+                <a href="https://wa.me/916369705152" target="_blank" title="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+                <a href="https://www.instagram.com/_.yamuna_.05?igsh=a3hlZHQwYTZsY2c2&utm_source=ig_contact_invite" target="_blank" title="Instagram"><i class="bx bxl-instagram"></i></a>
             </div>
         </div>
 
-        <div class="project-card">
-            <div class="project-header">
-                <h3>Digital Inclusion & Workforce Readiness</h3>
-                <a href="https://github.com/Yamuna-Shri" target="_blank" title="GitHub Repository"><i class='bx bxl-github' style="font-size: 28px; color: var(--navy);"></i></a>
-            </div>
-            <p>Architected a modular web app to assess student readiness using ML-based classification, resume parsing, and profile verification. Developed a trust-based scoring system with personalized roadmaps.</p>
-            <div class="tool-badges">
-                <span class="badge badge-green">Python</span>
-                <span class="badge badge-green">Flask</span>
-                <span class="badge badge-green">SQLAlchemy</span>
-                <span class="badge badge-green">Scikit-learn</span>
-                <span class="badge badge-green">Joblib</span>
-            </div>
+        <div class="contact-form">
+            <form action="https://formsubmit.co/yamunathangavel2005@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="text" name="name" placeholder="Enter Your Name" required>
+                <input type="email" name="email" placeholder="Enter Your Email" required>
+                <input type="text" name="subject" placeholder="Enter Your Subject" required>
+                <textarea name="message" cols="40" rows="8" placeholder="Enter Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
         </div>
+    </section>
 
-        <div class="project-card">
-            <div class="project-header">
-                <h3>DocuMind – Document Intelligence</h3>
-                <a href="https://github.com/Yamuna-Shri" target="_blank" title="GitHub Repository"><i class='bx bxl-github' style="font-size: 28px; color: var(--navy);"></i></a>
-            </div>
-            <p>Developed a scalable RAG-based platform for semantic search, multi-document Q&A, and insights from unstructured data using hybrid retrieval and knowledge graphs.</p>
-            <div class="tool-badges">
-                <span class="badge badge-green">Python</span>
-                <span class="badge badge-green">Streamlit</span>
-                <span class="badge badge-green">FAISS</span>
-                <span class="badge badge-green">BM25</span>
-                <span class="badge badge-green">Gemini API</span>
-            </div>
-        </div>
+    <!-- Footer -->
+    <footer class="last-text">
+        <p>Developed with love by Yamuna Shri © 2026</p>
+    </footer>
 
-        <div class="project-card">
-            <div class="project-header">
-                <h3>Digital Manipulation Detector</h3>
-                <a href="https://github.com/Yamuna-Shri" target="_blank" title="GitHub Repository"><i class='bx bxl-github' style="font-size: 28px; color: var(--navy);"></i></a>
-            </div>
-            <p>Engineered an AI-powered system to detect psychological manipulation in text using NLP, ML, and Transformer models, with explainable insights and counter-persuasion strategies.</p>
-            <div class="tool-badges">
-                <span class="badge badge-green">Python</span>
-                <span class="badge badge-green">NLP</span>
-                <span class="badge badge-green">BERT</span>
-                <span class="badge badge-green">NLTK</span>
-                <span class="badge badge-green">Streamlit</span>
-            </div>
-        </div>
+    <!-- Back to Top Button -->
+    <a href="#home" class="top" id="backToTop" aria-label="Back to top"><i class="bx bx-up-arrow-alt"></i></a>
 
-    </div>
-</section>
-        
-<section class="contact" id="contact">
-<div class="contact-text">
-<h2>Contact <span>Me</span></h2>
-<h4>Let's work Together</h4>
-<div class="contact-list">
-<li><i class='bx bxs-send'></i>contact@gmail.com</li>
-<li><i class='bx bxs-phone' ></i>0123456789</li>
-</div>
-<div class="contact-icons">
-<a href=""><i class='bx bxl-facebook-circle'></i></a>
-<a href=""><i class='bx bxl-twitter'></i></a>
-<a href=""><i class='bx bxl-instagram'></i></a>
-<a href=""><i class='bx bxl-linkedin'></i></a>
-</div>
-</div>
-
-<div class="contact-form">
-<form action="">
-<input type="text" placeholder="Enter Your Name" required>
-<input type="email" placeholder="Enter Your Email" required>
-<input type="text" placeholder="Enter Your Subject">
-<textarea name="" id="" cols="40" rows="10" placeholder="Enter Your Message"></textarea>
-<input type="submit" value="submit" class="send">
-</form>
-</div>
-</section>
-
-<div class="last-text">
-<p>Developed with love by Havindu Hemal© 2023</p>
-</div>
-<a href="#" class="top"><i class='bx bx-up-arrow-alt' ></i></a>
-
-
-
-        <script src="main.js"></script>
-    </body>
+    <script src="main.js"></script>
+</body>
 </html>

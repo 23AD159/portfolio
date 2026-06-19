@@ -1,295 +1,48 @@
-<!-- 
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Projects - Yamuna Shri</title>
-  <link rel="stylesheet" href="styles.css"/>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f9fafc;
-      margin: 0;
-      padding: 0;
-    }
-
-    .header {
-      background: #1e293b;
-      padding: 15px;
-      text-align: center;
-    }
-
-    .logo {
-      color: white;
-      font-size: 22px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .section {
-      max-width: 1100px;
-      margin: auto;
-      padding: 40px 20px;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 2rem;
-      margin-bottom: 30px;
-      color: #1e293b;
-    }
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-    }
-
-    .project-card {
-      background: white;
-      padding: 20px;
-      border-radius: 12px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .project-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
-    }
-
-    .project-card img {
-      width: 100%;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      margin-bottom: 15px;
-    }
-
-    .project-card h3 {
-      color: #2563eb;
-      margin-bottom: 10px;
-    }
-
-    .project-card p {
-      color: #555;
-      font-size: 14px;
-      line-height: 1.5;
-    }
-
-    .tech-stack {
-      font-size: 13px;
-      color: #1e293b;
-      margin-top: 10px;
-    }
-
-    .btn {
-      display: inline-block;
-      margin-top: 10px;
-      padding: 8px 14px;
-      background: #2563eb;
-      color: white;
-      border-radius: 6px;
-      font-size: 14px;
-      text-decoration: none;
-      transition: background 0.2s ease;
-    }
-
-    .btn:hover {
-      background: #1d4ed8;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-Stack Projects - Yamuna Shri</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Explore full-stack web applications developed by Yamuna Shri using React.js, Spring Boot, Node.js, Express.js, and MongoDB.">
+    
+    <!-- CSS and Boxicons -->
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 </head>
 <body>
-  <header class="header">
-    <a href="index.html" class="logo">Portfolio</a>
-  </header>
+    <!-- Sub-page Header -->
+    <header class="sub-header">
+        <a href="index.html" class="logo">Yamuna Shri</a>
+        <a href="index.html" class="back-link"><i class="bx bx-arrow-back"></i> Back to Portfolio</a>
+    </header>
 
-  <section class="section">
-    <h2 class="section-title">Projects</h2>
+    <!-- Content Area -->
+    <main class="sub-content">
+        <h2 class="section-title">Full-Stack Projects</h2>
+        
+        <div class="projects-grid">
+            <article class="project-card-highlight">
+                <h3>Telemedicine Consultation App</h3>
+                <p>Built a role-based virtual healthcare platform enabling patients to book appointments, doctors to manage schedules, and admins to oversee operations. Integrated secure JWT authentication and real-time data flow.</p>
+                <p class="tech-stack"><strong>Tech Stack:</strong> React.js, Spring Boot, Java, MySQL, JWT, Docker</p>
+                <a href="https://github.com/23AD159/tele-project-final" target="_blank" class="btn-project">View Project</a>
+            </article>
 
-    <div class="projects-grid">
-      <article class="project-card">
-        <img src="images/telemedicine.jpg" alt="Telemedicine App">
-        <h3>Telemedicine Consultation App (2025)</h3>
-        <p>
-          Built a role-based virtual healthcare platform enabling patients to book appointments, doctors to manage schedules, and admins to oversee operations. Integrated secure JWT authentication and real-time data flow.
-        </p>
-        <p class="tech-stack"><strong>Tech Stack:</strong> React.js, Spring Boot, Java, MySQL, JWT, Docker</p>
-        <a href="#" class="btn">View Project</a>
-      </article>
+            <article class="project-card-highlight">
+                <h3>HarvestIQ</h3>
+                <p>Built a smart agriculture platform connecting farmers and consumers with AI-powered crop quality checks, price insights, and delivery tracking for verified farm products.</p>
+                <p class="tech-stack"><strong>Tech Stack:</strong> React.js, Node.js, Express.js, MongoDB, TensorFlow</p>
+                <a href="https://github.com/23AD159/harvestIQ" target="_blank" class="btn-project">View Project</a>
+            </article>
+        </div>
+    </main>
 
-      <article class="project-card">
-        <img src="images/healthcare-hub.jpg" alt="Smart Healthcare Hub">
-        <h3>Smart Healthcare Hub (2025)</h3>
-        <p>
-          Developed a location-based healthcare platform with doctor search, consultation booking, and an online pharmacy with cart functionality. Implemented secure login and smooth UI experience.
-        </p>
-        <p class="tech-stack"><strong>Tech Stack:</strong> React.js, Node.js, Express.js, MongoDB</p>
-        <a href="#" class="btn">View Project</a>
-      </article>
-
-      <article class="project-card">
-        <img src="images/harvestiq.jpg" alt="HarvestIQ">
-        <h3>HarvestIQ (2025)</h3>
-        <p>
-          Built a smart agriculture platform connecting farmers and consumers with AI-powered crop quality checks, price insights, and delivery tracking for verified farm products.
-        </p>
-        <p class="tech-stack"><strong>Tech Stack:</strong> React.js, Node.js, Express.js, MongoDB, TensorFlow</p>
-        <a href="#" class="btn">View Project</a>
-      </article>
-    </div>
-  </section>
+    <!-- Footer -->
+    <footer class="last-text">
+        <p>Developed with love by Yamuna Shri</p>
+    </footer>
 </body>
 </html>
- -->
-
-
- <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Projects - Yamuna Shri</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f9fafc;
-      margin: 0;
-      padding: 0;
-    }
-
-    .header {
-      background: #191970;
-      padding: 15px;
-      text-align: center;
-    }
-
-    .logo {
-      color: white;
-      font-size: 22px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .section {
-      max-width: 1100px;
-      margin: auto;
-      padding: 40px 20px;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 2rem;
-      margin-bottom: 30px;
-      color: #191970;
-    }
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-    }
-
-    .project-card {
-      background: white;
-      padding: 20px;
-      border-radius: 12px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .project-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
-    }
-
-    .project-card img {
-      width: 100%;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      margin-bottom: 15px;
-    }
-
-    .project-card h3 {
-      color: #191970;
-      margin-bottom: 10px;
-    }
-
-    .project-card p {
-      color: #555;
-      font-size: 14px;
-      line-height: 1.5;
-    }
-
-    .tech-stack {
-      font-size: 13px;
-      color: #191970;
-      margin-top: 10px;
-    }
-
-    .btn {
-      display: inline-block;
-      margin-top: 10px;
-      padding: 8px 14px;
-      background: #191970;
-      color: white;
-      border-radius: 6px;
-      font-size: 14px;
-      text-decoration: none;
-      transition: background 0.2s ease, color 0.2s ease;
-    }
-
-    .btn:hover {
-      background: #ffb400;
-      color: #191970;
-    }
-  </style>
-</head>
-<body>
-  <header class="header">
-    <a href="index.html" class="logo">Portfolio</a>
-  </header>
-
-  <section class="section">
-    <h2 class="section-title">Projects</h2>
-
-    <div class="projects-grid">
-      <article class="project-card">
-        <img src="images/telemedicine.jpg" alt="Telemedicine App">
-        <h3>Telemedicine Consultation App (2025)</h3>
-        <p>
-          Built a role-based virtual healthcare platform enabling patients to book appointments, doctors to manage schedules, and admins to oversee operations. Integrated secure JWT authentication and real-time data flow.
-        </p>
-        <p class="tech-stack"><strong>Tech Stack:</strong> React.js, Spring Boot, Java, MySQL, JWT, Docker</p>
-        <a href="#" class="btn">View Project</a>
-      </article>
-
-      <article class="project-card">
-        <img src="images/healthcare-hub.jpg" alt="Smart Healthcare Hub">
-        <h3>Smart Healthcare Hub (2025)</h3>
-        <p>
-          Developed a location-based healthcare platform with doctor search, consultation booking, and an online pharmacy with cart functionality. Implemented secure login and smooth UI experience.
-        </p>
-        <p class="tech-stack"><strong>Tech Stack:</strong> React.js, Node.js, Express.js, MongoDB</p>
-        <a href="#" class="btn">View Project</a>
-      </article>
-
-      <article class="project-card">
-        <img src="images/harvestiq.jpg" alt="HarvestIQ">
-        <h3>HarvestIQ (2025)</h3>
-        <p>
-          Built a smart agriculture platform connecting farmers and consumers with AI-powered crop quality checks, price insights, and delivery tracking for verified farm products.
-        </p>
-        <p class="tech-stack"><strong>Tech Stack:</strong> React.js, Node.js, Express.js, MongoDB, TensorFlow</p>
-        <a href="#" class="btn">View Project</a>
-      </article>
-    </div>
-  </section>
-</body>
-</html>
-
